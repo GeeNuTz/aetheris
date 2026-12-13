@@ -4,13 +4,24 @@ Vivid Aetheris: full-strength purple gradient, layered surfaces, readable text. 
 
 ## Install
 
-- Desktop (Vencord/Vesktop): [`Aetheris.theme.css`](https://github.com/GeeNuTz/discord-themes/releases/latest/download/Aetheris.theme.css)
-- Mobile (Revenge): [`Aetheris-Revenge.json`](https://github.com/GeeNuTz/discord-themes/releases/latest/download/Aetheris-Revenge.json)
+- **Desktop** (Vencord / Vesktop): [Aetheris.theme.css](https://raw.githubusercontent.com/GeeNuTz/aetheris/main/Aetheris.theme.css)
+- **Mobile** (Revenge): [Aetheris-Revenge.json](https://raw.githubusercontent.com/GeeNuTz/aetheris/main/Aetheris-Revenge.json)
 
-## Where this lives
+Paste the raw link into your client’s theme importer, or download the file and add it locally.
 
-The build is produced and released from the [`GeeNuTz/discord-themes`](https://github.com/GeeNuTz/discord-themes) monorepo; this repository is the per-theme home so the theme has its own description, README and issue tracker.
+## Palette
 
-## Credits
+| role | colour |
+|---|---|
+| accent | `#9360f0` |
+| background | `#120548` |
 
-Palette and structure belong to their original authors; see the monorepo README.
+**Variants:** base, BG, Deep
+
+## Source
+
+The CSS and the Revenge manifest in this repository are the published artefacts.
+
+## License
+
+See the licence of the original theme project; the built files are redistributed unchanged.
